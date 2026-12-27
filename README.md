@@ -29,27 +29,27 @@ An interactive **6-page Power BI navigational dashboard** and executive presenta
 ## 🖼️ Dashboard Pages
 
 ### 1. Global Medal Overview
-![Global Medal Overview](images/page_1_global_overview.png)
+![Global Medal Overview](images/page_1.webp)
 *Tracks all-time medal growth, geographic distribution, top 10 countries, and year-wise event counts.*
 
 ### 2. Country Insights
-![Country Insights](images/page_2_country_insights.png)
+![Country Insights](images/page_2.webp)
 *Interactive country report card comparing medal efficiency (13.25 global benchmark), Gold/Silver/Bronze split, and Team (65.76%) vs. Individual (34.24%) medals.*
 
 ### 3. Athlete Spotlight
-![Athlete Spotlight](images/page_3_athlete_spotlight.png)
+![Athlete Spotlight](images/page_3_athlete_spotlight.webp)
 *Highlights medal scarcity (20.3% win rate), all-time legends (Michael Phelps – 28, Larisa Latynina – 18, Marit Bjørgen – 15), career longevity (Ian Millar – 10 Games), and peak winning age (22–26).*
 
 ### 4. Sport & Event Analysis
-![Sport & Event Analysis](images/page_4_sport_event_analysis.png)
+![Sport & Event Analysis](images/page_4_sport_event_analysis.webp)
 *Breaks down 112 sports, country dominance (USA leads with 6.3K athlete medals), and waves of newly added events.*
 
 ### 5. Host Country Analysis
-![Host Country Analysis](images/page_5_host_country_analysis.png)
+![Host Country Analysis](images/page_5_host_country_analysis.webp)
 *Quantifies the 4x "Home-Field Advantage" across 59 hosted Games and tracks hosted event volume.*
 
 ### 6. Gender & Demographics
-![Gender & Demographics](images/page_6_gender_demographics.png)
+![Gender & Demographics](images/page_6_gender_demographics.webp)
 *Visualizes female participation surging to 47.8% in 2020, athlete age cohorts (20–25 leads with 86K participants), and the 11-to-73 age span of medal winners.*
 
 ---
